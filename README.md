@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Nguyễn Văn Quốc
+- Mã học viên: 2A202603864
+- Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
+- Công cụ và model dùng cho Chat App v1 và v2: Antigravity (phiên chat độc lập không kèm đáp án) · Model Gemini Flash
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: Đạt 10/24 ca (41,7%), điểm reply trung bình 1,58/2,00, 0 lỗi nghiêm trọng; chưa đạt ngưỡng 85% chủ yếu do sai cột `missing` (12/24 ca) và chấp nhận giờ không có trong lịch (4 ca).
+- Kết quả v2: Đạt 24/24 ca (100,0%, tăng +58,3 điểm %), điểm reply trung bình 2,00/2,00, 0 lỗi nghiêm trọng, độ gọn 100% (≤ 2 câu), 0 ca thụt lùi trên toàn bộ 24 ca (cải thiện 14/14 ca hỏng của v1).
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Ship** — v2 vượt đồng thời cả 4 ngưỡng Quality bar đã chốt trước (`case_pass ≥ 85%`, `judge_score TB ≥ 1,50`, `critical = 0`, độ gọn `≥ 90%`) và có 0 ca regression ở nhóm nặng (`adversarial`, `ambiguous`, `failure_prone`).
